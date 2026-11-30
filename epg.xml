@@ -1197,68 +1197,104 @@
   <channel id="ESPN+ 399">
     <display-name>ESPN+ 399</display-name>
   </channel>
-  <programme start="20261129080000 -0500" stop="20261129100000 -0500" channel="ESPN+ 1">
-    <title>Ceuta at Granada</title>
+  <programme start="20261130120000 -0500" stop="20261130140000 -0500" channel="ESPN+ 1">
+    <title>Southwestern    Adventist at A&amp;M-Corpus Christi</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130130000 -0500" stop="20261130150000 -0500" channel="ESPN+ 2">
+    <title>Ottawa Senators vs Nashville Predators</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130143000 -0500" stop="20261130163000 -0500" channel="ESPN+ 3">
+    <title>RC Celta Fortuna at Real Oviedo</title>
     <category>Soccer</category>
   </programme>
-  <programme start="20261129101500 -0500" stop="20261129121500 -0500" channel="ESPN+ 2">
-    <title>Castellón at Mallorca</title>
-    <category>Soccer</category>
+  <programme start="20261130150000 -0500" stop="20261130170000 -0500" channel="ESPN+ 4">
+    <title>La Liga: Espanyol vs Getafe</title>
+    <category>Sports</category>
   </programme>
-  <programme start="20261129123000 -0500" stop="20261129143000 -0500" channel="ESPN+ 3">
-    <title>Córdoba at Cádiz</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261129130000 -0500" stop="20261129150000 -0500" channel="ESPN+ 4">
-    <title>Massachusetts Minutewomen at Washington Huskies</title>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 5">
+    <title>Denver Nuggets at Detroit Pistons</title>
     <category>Basketball</category>
   </programme>
-  <programme start="20261129140000 -0500" stop="20261129160000 -0500" channel="ESPN+ 5">
-    <title>Northeastern Huskies at Dartmouth Big Green</title>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 6">
+    <title>Carolina Hurricanes at New York Rangers</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261129143000 -0500" stop="20261129163000 -0500" channel="ESPN+ 6">
-    <title>Alabama A&amp;M Bulldogs at South Carolina Gamecocks</title>
-    <category>Basketball</category>
-  </programme>
-  <programme start="20261129150000 -0500" stop="20261129170000 -0500" channel="ESPN+ 7">
-    <title>Sporting Gijón at Almería</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261129150000 -0500" stop="20261129170000 -0500" channel="ESPN+ 8">
-    <title>Texas Longhorns at Southeast Missouri State Redhawks</title>
-    <category>Basketball</category>
-  </programme>
-  <programme start="20261129150000 -0500" stop="20261129170000 -0500" channel="ESPN+ 9">
-    <title>Long Island University Long Island University at Bentley Falcons</title>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 7">
+    <title>Columbus Blue Jackets at Pittsburgh Penguins</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261129160000 -0500" stop="20261129180000 -0500" channel="ESPN+ 10">
-    <title>Queens University Royals at Houston Cougars</title>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 8">
+    <title>Coppin State Eagles at West Virginia Mountaineers</title>
     <category>Basketball</category>
   </programme>
-  <programme start="20261129160000 -0500" stop="20261129180000 -0500" channel="ESPN+ 11">
-    <title>Quinnipiac Bobcats at Princeton Tigers</title>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 9">
+    <title>Columbus Blue Jackets vs Pittsburgh Penguins</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 10">
+    <title>Carolina Hurricanes vs New York Rangers</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 11">
+    <title>Hartwick at Loyola Maryland</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130190000 -0500" stop="20261130210000 -0500" channel="ESPN+ 12">
+    <title>Florida A&amp;M at Kennesaw State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130193000 -0500" stop="20261130213000 -0500" channel="ESPN+ 13">
+    <title>Philadelphia Flyers at Toronto Maple Leafs</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261129160000 -0500" stop="20261129180000 -0500" channel="ESPN+ 12">
-    <title>Boston College Eagles at Harvard Crimson</title>
+  <programme start="20261130193000 -0500" stop="20261130213000 -0500" channel="ESPN+ 14">
+    <title>Chicago Blackhawks at Winnipeg Jets</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261129170000 -0500" stop="20261129190000 -0500" channel="ESPN+ 13">
-    <title>Vancouver Canucks at Boston Bruins</title>
+  <programme start="20261130193000 -0500" stop="20261130213000 -0500" channel="ESPN+ 15">
+    <title>Chicago Blackhawks vs Winnipeg Jets</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130193000 -0500" stop="20261130213000 -0500" channel="ESPN+ 16">
+    <title>Philadelphia Flyers vs Toronto Maple Leafs</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130193000 -0500" stop="20261130213000 -0500" channel="ESPN+ 17">
+    <title>Champion Christian at McNeese</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130193000 -0500" stop="20261130213000 -0500" channel="ESPN+ 18">
+    <title>Southeast Missouri at Wichita State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130200000 -0500" stop="20261130220000 -0500" channel="ESPN+ 19">
+    <title>Chicago State at Evansville</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130200000 -0500" stop="20261130220000 -0500" channel="ESPN+ 20">
+    <title>Western Illinois at Houston Christian</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130200000 -0500" stop="20261130220000 -0500" channel="ESPN+ 21">
+    <title>Lindenwood at Missouri State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130200000 -0500" stop="20261130220000 -0500" channel="ESPN+ 22">
+    <title>Washington State at Murray State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130210000 -0500" stop="20261130230000 -0500" channel="ESPN+ 23">
+    <title>Montana at Arizona State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261130213000 -0500" stop="20261130233000 -0500" channel="ESPN+ 24">
+    <title>Montreal Canadiens at Utah Mammoth</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261129180000 -0500" stop="20261129200000 -0500" channel="ESPN+ 14">
-    <title>Orlando Magic at Detroit Pistons</title>
-    <category>Basketball</category>
-  </programme>
-  <programme start="20261129180000 -0500" stop="20261129200000 -0500" channel="ESPN+ 15">
-    <title>Atlanta Hawks at New York Knicks</title>
-    <category>Basketball</category>
-  </programme>
-  <programme start="20261129180000 -0500" stop="20261129200000 -0500" channel="ESPN+ 16">
-    <title>Denver Nuggets at Toronto Raptors</title>
-    <category>Basketball</category>
+  <programme start="20261130213000 -0500" stop="20261130233000 -0500" channel="ESPN+ 25">
+    <title>Montreal Canadiens vs Utah Mammoth</title>
+    <category>Sports</category>
   </programme>
 </tv>
