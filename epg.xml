@@ -1197,20 +1197,96 @@
   <channel id="ESPN+ 399">
     <display-name>ESPN+ 399</display-name>
   </channel>
-  <programme start="20261216190000 -0500" stop="20261216210000 -0500" channel="ESPN+ 1">
-    <title>Northern Arizona Lumberjacks at West Virginia Mountaineers</title>
-    <category>Basketball</category>
+  <programme start="20261217140000 -0500" stop="20261217160000 -0500" channel="ESPN+ 1">
+    <title>Judson at IU    Indianapolis</title>
+    <category>Sports</category>
   </programme>
-  <programme start="20261216200000 -0500" stop="20261216220000 -0500" channel="ESPN+ 2">
-    <title>Miami Heat at Memphis Grizzlies</title>
-    <category>Basketball</category>
-  </programme>
-  <programme start="20261216210000 -0500" stop="20261216230000 -0500" channel="ESPN+ 3">
-    <title>New York Islanders at Colorado Avalanche</title>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 2">
+    <title>St. Louis Blues at Boston Bruins</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261216210000 -0500" stop="20261216230000 -0500" channel="ESPN+ 4">
-    <title>Vancouver Canucks at Anaheim Ducks</title>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 3">
+    <title>Calgary Flames at Tampa Bay Lightning</title>
     <category>Hockey</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 4">
+    <title>Los Angeles Kings at Pittsburgh Penguins</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 5">
+    <title>Detroit Red Wings at Washington Capitals</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 6">
+    <title>Seattle Kraken at Columbus Blue Jackets</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 7">
+    <title>Calgary Flames vs Tampa Bay Lightning</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 8">
+    <title>Detroit Red Wings vs Washington Capitals</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 9">
+    <title>Los Angeles Kings vs Pittsburgh Penguins</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 10">
+    <title>Seattle Kraken vs Columbus Blue Jackets</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 11">
+    <title>St. Louis Blues vs Boston Bruins</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217190000 -0500" stop="20261217210000 -0500" channel="ESPN+ 12">
+    <title>Coppin State at Liberty</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217193000 -0500" stop="20261217213000 -0500" channel="ESPN+ 13">
+    <title>Toronto Maple Leafs vs New Jersey Devils</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217193000 -0500" stop="20261217213000 -0500" channel="ESPN+ 14">
+    <title>Champion Christian at Central Arkansas</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217193000 -0500" stop="20261217213000 -0500" channel="ESPN+ 15">
+    <title>Middle Tennessee at UAB</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217200000 -0500" stop="20261217220000 -0500" channel="ESPN+ 16">
+    <title>Dallas Stars at Edmonton Oilers</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261217200000 -0500" stop="20261217220000 -0500" channel="ESPN+ 17">
+    <title>Dallas Stars vs Edmonton Oilers</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217203000 -0500" stop="20261217223000 -0500" channel="ESPN+ 18">
+    <title>Nicholls at Houston Christian</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217203000 -0500" stop="20261217223000 -0500" channel="ESPN+ 19">
+    <title>U. of the Southwest at NM State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217210000 -0500" stop="20261217230000 -0500" channel="ESPN+ 20">
+    <title>Atlanta Hawks at Denver Nuggets</title>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261217210000 -0500" stop="20261217230000 -0500" channel="ESPN+ 21">
+    <title>Carolina Hurricanes at Utah Mammoth</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261217210000 -0500" stop="20261217230000 -0500" channel="ESPN+ 22">
+    <title>Carolina Hurricanes vs Utah Mammoth</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261217210000 -0500" stop="20261217230000 -0500" channel="ESPN+ 23">
+    <title>Seattle Pacific at Eastern Washington</title>
+    <category>Sports</category>
   </programme>
 </tv>
