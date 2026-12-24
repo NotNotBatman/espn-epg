@@ -1197,20 +1197,4 @@
   <channel id="ESPN+ 399">
     <display-name>ESPN+ 399</display-name>
   </channel>
-  <programme start="20261223140000 -0500" stop="20261223160000 -0500" channel="ESPN+ 1">
-    <title>Ohio at Robert Morris</title>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261223190000 -0500" stop="20261223210000 -0500" channel="ESPN+ 2">
-    <title>West Virginia Tech at Marshall</title>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261223190000 -0500" stop="20261223210000 -0500" channel="ESPN+ 3">
-    <title>Southeastern Louisiana at Dayton</title>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261223200000 -0500" stop="20261223220000 -0500" channel="ESPN+ 4">
-    <title>Idaho at Arizona State</title>
-    <category>Sports</category>
-  </programme>
 </tv>
