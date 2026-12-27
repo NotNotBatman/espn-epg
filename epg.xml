@@ -1197,72 +1197,48 @@
   <channel id="ESPN+ 399">
     <display-name>ESPN+ 399</display-name>
   </channel>
-  <programme start="20261226073000 -0500" stop="20261226093000 -0500" channel="ESPN+ 1">
-    <title>Middlesbrough at Sheffield United</title>
-    <category>Soccer</category>
+  <programme start="20261227140000 -0500" stop="20261227160000 -0500" channel="ESPN+ 1">
+    <title>Cleary University Cougars at Duquesne Dukes</title>
+    <category>Basketball</category>
   </programme>
-  <programme start="20261226100000 -0500" stop="20261226120000 -0500" channel="ESPN+ 2">
-    <title>Millwall at Cardiff City</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226100000 -0500" stop="20261226120000 -0500" channel="ESPN+ 3">
-    <title>West Bromwich Albion at Lincoln City</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226100000 -0500" stop="20261226120000 -0500" channel="ESPN+ 4">
-    <title>Watford at Portsmouth</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226100000 -0500" stop="20261226120000 -0500" channel="ESPN+ 5">
-    <title>Derby County at Preston North End</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226100000 -0500" stop="20261226120000 -0500" channel="ESPN+ 6">
-    <title>Bristol City at Queens Park Rangers</title>
-    <category>Soccer</category>
-  </programme>
-  <programme start="20261226180000 -0500" stop="20261226200000 -0500" channel="ESPN+ 7">
-    <title>Tampa Bay Lightning at Florida Panthers</title>
+  <programme start="20261227150000 -0500" stop="20261227170000 -0500" channel="ESPN+ 2">
+    <title>Philadelphia Flyers at Chicago Blackhawks</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261226190000 -0500" stop="20261226210000 -0500" channel="ESPN+ 8">
-    <title>New York Islanders at Boston Bruins</title>
+  <programme start="20261227150000 -0500" stop="20261227170000 -0500" channel="ESPN+ 3">
+    <title>Missouri Baptist Spartans at Saint Louis Billikens</title>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261227153000 -0500" stop="20261227173000 -0500" channel="ESPN+ 4">
+    <title>Our Lady of the Lake Saints at Sam Houston Bearkats</title>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261227160000 -0500" stop="20261227180000 -0500" channel="ESPN+ 5">
+    <title>McDaniel Green Terror at George Mason Patriots</title>
+    <category>Basketball</category>
+  </programme>
+  <programme start="20261227170000 -0500" stop="20261227190000 -0500" channel="ESPN+ 6">
+    <title>New York Rangers at St. Louis Blues</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261226190000 -0500" stop="20261226210000 -0500" channel="ESPN+ 9">
-    <title>New Jersey Devils at Buffalo Sabres</title>
+  <programme start="20261227180000 -0500" stop="20261227200000 -0500" channel="ESPN+ 7">
+    <title>Edmonton Oilers at Columbus Blue Jackets</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261226190000 -0500" stop="20261226210000 -0500" channel="ESPN+ 10">
-    <title>Toronto Maple Leafs at Montreal Canadiens</title>
+  <programme start="20261227190000 -0500" stop="20261227210000 -0500" channel="ESPN+ 8">
+    <title>Dallas Stars at Montreal Canadiens</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261226190000 -0500" stop="20261226210000 -0500" channel="ESPN+ 11">
-    <title>Pittsburgh Penguins at Carolina Hurricanes</title>
+  <programme start="20261227190000 -0500" stop="20261227210000 -0500" channel="ESPN+ 9">
+    <title>Boston Bruins at New Jersey Devils</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261226190000 -0500" stop="20261226210000 -0500" channel="ESPN+ 12">
-    <title>Detroit Red Wings at Nashville Predators</title>
+  <programme start="20261227190000 -0500" stop="20261227210000 -0500" channel="ESPN+ 10">
+    <title>Ottawa Senators at New York Islanders</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261226190000 -0500" stop="20261226210000 -0500" channel="ESPN+ 13">
-    <title>Winnipeg Jets at Minnesota Wild</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261226200000 -0500" stop="20261226220000 -0500" channel="ESPN+ 14">
-    <title>Columbus Blue Jackets at Washington Capitals</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261226220000 -0500" stop="20261227000000 -0500" channel="ESPN+ 15">
-    <title>Vancouver Canucks at Calgary Flames</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261226220000 -0500" stop="20261227000000 -0500" channel="ESPN+ 16">
-    <title>Utah Mammoth at Los Angeles Kings</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261226220000 -0500" stop="20261227000000 -0500" channel="ESPN+ 17">
-    <title>Vegas Golden Knights at San Jose Sharks</title>
+  <programme start="20261227200000 -0500" stop="20261227220000 -0500" channel="ESPN+ 11">
+    <title>Colorado Avalanche at Anaheim Ducks</title>
     <category>Hockey</category>
   </programme>
 </tv>
