@@ -1197,48 +1197,156 @@
   <channel id="ESPN+ 399">
     <display-name>ESPN+ 399</display-name>
   </channel>
-  <programme start="20261227140000 -0500" stop="20261227160000 -0500" channel="ESPN+ 1">
-    <title>Cleary University Cougars at Duquesne Dukes</title>
+  <programme start="20261228130000 -0500" stop="20261228150000 -0500" channel="ESPN+ 1">
+    <title>St. Thomas (FL) at Florida Atlantic</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228140000 -0500" stop="20261228160000 -0500" channel="ESPN+ 2">
+    <title>Vegas Golden Knights at Minnesota Wild</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228140000 -0500" stop="20261228160000 -0500" channel="ESPN+ 3">
+    <title>Vegas Golden Knights vs Minnesota Wild</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228140000 -0500" stop="20261228160000 -0500" channel="ESPN+ 4">
+    <title>Roberts Wesleyan at St. Bonaventure</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228140000 -0500" stop="20261228160000 -0500" channel="ESPN+ 5">
+    <title>Florida Tech at FGCU</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228140000 -0500" stop="20261228160000 -0500" channel="ESPN+ 6">
+    <title>Virginia U. of Lynchburg at USC Upstate</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228140000 -0500" stop="20261228160000 -0500" channel="ESPN+ 7">
+    <title>Fort Lauderdale at Jacksonville</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228150000 -0500" stop="20261228170000 -0500" channel="ESPN+ 8">
+    <title>Ferris State Bulldogs at St. Lawrence Saints</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228150000 -0500" stop="20261228170000 -0500" channel="ESPN+ 9">
+    <title>Morris at Winthrop</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228170000 -0500" stop="20261228190000 -0500" channel="ESPN+ 10">
+    <title>Evergreen State at Portland</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228170000 -0500" stop="20261228190000 -0500" channel="ESPN+ 11">
+    <title>Charleston Southern at Old Dominion</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228170000 -0500" stop="20261228190000 -0500" channel="ESPN+ 12">
+    <title>Lynchburg at Longwood</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 13">
+    <title>Detroit Red Wings at Buffalo Sabres</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 14">
+    <title>Nashville Predators at Florida Panthers</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 15">
+    <title>Edmonton Oilers at Washington Capitals</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 16">
+    <title>Tampa Bay Lightning at Carolina Hurricanes</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 17">
+    <title>Army Black Knights at Long Island University Long Island University</title>
+    <category>Hockey</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 18">
+    <title>Detroit Red Wings vs Buffalo Sabres</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 19">
+    <title>Nashville Predators vs Florida Panthers</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 20">
+    <title>Tampa Bay Lightning vs Carolina Hurricanes</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 21">
+    <title>Edmonton Oilers vs Washington Capitals</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 22">
+    <title>Notre Dame (MD) at James Madison</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 23">
+    <title>Pfieffer at High Point</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 24">
+    <title>Mobile at South Alabama</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228190000 -0500" stop="20261228210000 -0500" channel="ESPN+ 25">
+    <title>Columbia International at Presbyterian</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228193000 -0500" stop="20261228213000 -0500" channel="ESPN+ 26">
+    <title>Mississippi Valley State Delta Devils at Texas Tech Red Raiders</title>
     <category>Basketball</category>
   </programme>
-  <programme start="20261227150000 -0500" stop="20261227170000 -0500" channel="ESPN+ 2">
-    <title>Philadelphia Flyers at Chicago Blackhawks</title>
+  <programme start="20261228193000 -0500" stop="20261228213000 -0500" channel="ESPN+ 27">
+    <title>San Jose Sharks vs Winnipeg Jets</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228193000 -0500" stop="20261228213000 -0500" channel="ESPN+ 28">
+    <title>Bethel at WKU</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228193000 -0500" stop="20261228213000 -0500" channel="ESPN+ 29">
+    <title>Mississippi Valley State at Texas Tech</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228193000 -0500" stop="20261228213000 -0500" channel="ESPN+ 30">
+    <title>Stetson at Central Arkansas</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228200000 -0500" stop="20261228220000 -0500" channel="ESPN+ 31">
+    <title>San Jose Sharks at Winnipeg Jets</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261227150000 -0500" stop="20261227170000 -0500" channel="ESPN+ 3">
-    <title>Missouri Baptist Spartans at Saint Louis Billikens</title>
-    <category>Basketball</category>
+  <programme start="20261228200000 -0500" stop="20261228220000 -0500" channel="ESPN+ 32">
+    <title>Brescia at Southern Indiana</title>
+    <category>Sports</category>
   </programme>
-  <programme start="20261227153000 -0500" stop="20261227173000 -0500" channel="ESPN+ 4">
-    <title>Our Lady of the Lake Saints at Sam Houston Bearkats</title>
-    <category>Basketball</category>
+  <programme start="20261228200000 -0500" stop="20261228220000 -0500" channel="ESPN+ 33">
+    <title>West Florida at Tarleton</title>
+    <category>Sports</category>
   </programme>
-  <programme start="20261227160000 -0500" stop="20261227180000 -0500" channel="ESPN+ 5">
-    <title>McDaniel Green Terror at George Mason Patriots</title>
-    <category>Basketball</category>
+  <programme start="20261228200000 -0500" stop="20261228220000 -0500" channel="ESPN+ 34">
+    <title>Benedictine Mesa at Northern Arizona</title>
+    <category>Sports</category>
   </programme>
-  <programme start="20261227170000 -0500" stop="20261227190000 -0500" channel="ESPN+ 6">
-    <title>New York Rangers at St. Louis Blues</title>
+  <programme start="20261228200000 -0500" stop="20261228220000 -0500" channel="ESPN+ 35">
+    <title>UT Southern at Austin Peay</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228210000 -0500" stop="20261228230000 -0500" channel="ESPN+ 36">
+    <title>Northwest Indian at Idaho State</title>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261228213000 -0500" stop="20261228233000 -0500" channel="ESPN+ 37">
+    <title>Los Angeles Kings at Vancouver Canucks</title>
     <category>Hockey</category>
   </programme>
-  <programme start="20261227180000 -0500" stop="20261227200000 -0500" channel="ESPN+ 7">
-    <title>Edmonton Oilers at Columbus Blue Jackets</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261227190000 -0500" stop="20261227210000 -0500" channel="ESPN+ 8">
-    <title>Dallas Stars at Montreal Canadiens</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261227190000 -0500" stop="20261227210000 -0500" channel="ESPN+ 9">
-    <title>Boston Bruins at New Jersey Devils</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261227190000 -0500" stop="20261227210000 -0500" channel="ESPN+ 10">
-    <title>Ottawa Senators at New York Islanders</title>
-    <category>Hockey</category>
-  </programme>
-  <programme start="20261227200000 -0500" stop="20261227220000 -0500" channel="ESPN+ 11">
-    <title>Colorado Avalanche at Anaheim Ducks</title>
-    <category>Hockey</category>
+  <programme start="20261228213000 -0500" stop="20261228233000 -0500" channel="ESPN+ 38">
+    <title>Los Angeles Kings vs Vancouver Canucks</title>
+    <category>Sports</category>
   </programme>
 </tv>
